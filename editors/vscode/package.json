@@ -1,0 +1,29 @@
+{
+  "name": "ats-optimus-prime-lsp",
+  "displayName": "ATS Optimus Prime LSP",
+  "description": "Resume and ATS diagnostics (local stdio server)",
+  "version": "0.2.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Linters", "Other"],
+  "activationEvents": [
+    "onLanguage:markdown",
+    "onLanguage:plaintext",
+    "onLanguage:resume"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "resume",
+        "aliases": ["Resume", "CV"],
+        "extensions": [".resume.md", ".cv.md", ".resume.txt"]
+      }
+    ]
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.1"
+  }
+}

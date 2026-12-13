@@ -16,7 +16,9 @@ type TextDocumentCodeActionResponse struct {
 	Result []CodeAction `json:"result"`
 }
 
-type CodeActionContext struct{}
+type CodeActionContext struct {
+	Diagnostics []Diagnostic `json:"diagnostics"`
+}
 
 type CodeAction struct {
 	Title   string         `json:"title"`

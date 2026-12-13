@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "*resume*.md": "resume",
+    "*Resume*.md": "resume",
+    "*cv*.md": "resume",
+    "*CV*.md": "resume"
+  }
+}

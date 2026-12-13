@@ -15,5 +15,6 @@ type Diagnostic struct {
 	// error = 1, warning = 2, info = 3, hint = 4
 	Severity int    `json:"severity"`
 	Source   string `json:"source"`
+	Code     string `json:"code,omitempty"`
 	Message  string `json:"message"`
 }

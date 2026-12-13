@@ -54,8 +54,8 @@ func NewInitializeResponse(id int) InitializeResponse {
 				CompletionProvider: map[string]any{},
 			},
 			ServerInfo: ServerInfo{
-				Name:    "lspfromscratch",
-				Version: "0.1.0",
+				Name:    "ats-optimus-prime-lsp",
+				Version: "0.2.0",
 			},
 		},
 	}
